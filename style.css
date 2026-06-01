@@ -1,0 +1,88 @@
+body{
+    margin:0;
+    padding:0;
+    background-color:white;
+    font-family:Arial, sans-serif;
+}
+
+.header{
+    width:100%;
+    height:90px;
+    background-color:#1e4f82;
+    text-align:center;
+}
+
+.header h1{
+    color:white;
+    padding-top:25px;
+    font-size:40px;
+}
+
+.banner{
+    width:100%;
+    height:400px;
+}
+
+.puppy-table{
+    margin:auto;
+    border-spacing:40px;
+}
+
+.puppy-img{
+    width:250px;
+    height:250px;
+    border-radius:15px;
+    transition:0.4s;
+}
+
+.puppy-img:hover{
+    transform:scale(1.08);
+    box-shadow:0px 0px 15px gray;
+}
+
+.missing-box{
+    width:250px;
+    height:250px;
+    background-color:#ff2c7d;
+    text-align:center;
+    font-size:35px;
+    color:white;
+    font-weight:bold;
+    border-radius:15px;
+}
+
+.title{
+    text-align:center;
+    font-size:35px;
+    color:#1e4f82;
+}
+
+.more-puppies{
+    margin:auto;
+    border-spacing:60px;
+}
+
+.more-puppies img{
+    width:350px;
+    height:350px;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.more-puppies img:hover{
+    opacity:0.8;
+    transform:rotate(2deg);
+} 
+
+.footer{
+    width:100%;
+    height:110px;
+    background-color:#1e4f82;
+    text-align:center;
+    margin-top:50px;
+}
+
+.footer h2{
+    color:white;
+    padding-top:35px;
+}
